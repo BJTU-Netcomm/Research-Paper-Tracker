@@ -34,3 +34,5 @@
 | 2026-12-02 | SIRCA: Root Cause Attribution in LLM Agent Trajectories via Static Interventions | 2026 | Agent / Failure Attribution | arXiv 预印本 | — | [卡片](../focused_papers/rca_agent_reliability/liu_chuntai/2026-12-02-sirca.md) |
 
 | 2026-12-04 | CoMambaAD: Expanded Convolutional State Space Duality for Multiscale Time Series Anomaly Detection | 2026 | Time Series / Anomaly Detection | arXiv 预印本 | — | [卡片](../papers/2026/12/2026-12-04-comambaad.md) |
+
+| 2026-12-07 | LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors | 2026 | LLM / Time Series / Anomaly Detection | 预印本；workshop为作者/机构报告 | — | [卡片](../papers/2026/12/2026-12-07-llmdp-u.md) |

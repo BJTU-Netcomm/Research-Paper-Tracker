@@ -2,9 +2,13 @@
 
 ## Agent / LLM
 
+- [LLMDP-U：将LLM适配编译成持久检测程序](../papers/2026/12/2026-12-07-llmdp-u.md)（2026-12-07）
+
 - [CLEW：日志锚定与 Agent 代码追溯](../focused_papers/rca_agent_reliability/liu_chuntai/2026-11-18-clew.md)
 
 ## Time Series
+
+- [LLMDP-U：将LLM适配编译成持久检测程序](../papers/2026/12/2026-12-07-llmdp-u.md)（2026-12-07）
 
 - [CoMambaAD：SSD全局背景与多尺度局部细化](../papers/2026/12/2026-12-04-comambaad.md)（2026-12-04）
 
@@ -22,6 +26,8 @@
 
 ## Anomaly Detection
 
+- [LLMDP-U：将LLM适配编译成持久检测程序](../papers/2026/12/2026-12-07-llmdp-u.md)（2026-12-07）
+
 - [CoMambaAD：SSD全局背景与多尺度局部细化](../papers/2026/12/2026-12-04-comambaad.md)（2026-12-04）
 
 - [STAGER：多尺度时间表示与全局关系背景](../papers/2026/11/2026-11-27-stager.md)（2026-11-27）
@@ -37,7 +43,7 @@
 
 - [PACT：既有故障类别在变化工况下的分类](../papers/2026/11/2026-11-20-pact.md)（2026-11-20）；不等同于因果根因定位。
 
-主题可重复归类，独立论文共 24 篇；收录日期见各卡片与总索引。
+主题可重复归类，独立论文共 25 篇；收录日期见各卡片与总索引。
 
 ## 开题报告相关专题
 
