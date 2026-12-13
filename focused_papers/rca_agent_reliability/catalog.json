@@ -201,6 +201,16 @@
       ],
       "copies": [],
       "synced_sha256": "057e78a2c2506c43468dada72dc0da1be7fbe4013e9bb0bc5dde044564629f50"
+    },
+    {
+      "paper_id": "arxiv:2612.10987",
+      "title": "TRACE: Training-Free Visual Anomaly Detection and Root-Cause Explanation for Multivariate Time Series",
+      "canonical": "focused_papers/rca_agent_reliability/dong_hong/2026-12-14-trace.md",
+      "groups": [
+        "dong_hong"
+      ],
+      "copies": [],
+      "synced_sha256": "595c332e97e830a15d306444f40925c05c2cf9cd927cb716011be0a0e4a1fdfb"
     }
   ],
   "storage_policy": "Focused notes live only in category directories; canonical is one category note and copies contains other categories only."

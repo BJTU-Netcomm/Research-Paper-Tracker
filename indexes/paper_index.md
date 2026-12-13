@@ -36,3 +36,5 @@
 | 2026-12-04 | CoMambaAD: Expanded Convolutional State Space Duality for Multiscale Time Series Anomaly Detection | 2026 | Time Series / Anomaly Detection | arXiv 预印本 | — | [卡片](../papers/2026/12/2026-12-04-comambaad.md) |
 
 | 2026-12-07 | LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors | 2026 | LLM / Time Series / Anomaly Detection | 预印本；workshop为作者/机构报告 | — | [卡片](../papers/2026/12/2026-12-07-llmdp-u.md) |
+
+| 2026-12-14 | TRACE: Training-Free Visual Anomaly Detection and Root-Cause Explanation for Multivariate Time Series | 2026 | Time Series / Anomaly Detection / RCA | 预印本；AAAI2027为作者声明 | — | [卡片](../focused_papers/rca_agent_reliability/dong_hong/2026-12-14-trace.md) |
