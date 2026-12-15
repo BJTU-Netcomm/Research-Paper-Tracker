@@ -211,6 +211,26 @@
       ],
       "copies": [],
       "synced_sha256": "595c332e97e830a15d306444f40925c05c2cf9cd927cb716011be0a0e4a1fdfb"
+    },
+    {
+      "paper_id": "arxiv:2612.17171",
+      "title": "ASSAY: Testing Harness Edits Where the Agent Fails",
+      "canonical": "focused_papers/rca_agent_reliability/liu_chuntai/2026-12-16-assay.md",
+      "groups": [
+        "liu_chuntai"
+      ],
+      "copies": [],
+      "synced_sha256": "f53650bf73c23b5839494d5e36425a463358c4eed78acf2d42ca3cdcc7cade0b"
+    },
+    {
+      "paper_id": "arxiv:2612.21545",
+      "title": "From mechanistic simulation to agentic operational intelligence for adaptive and sustainable wastewater treatment",
+      "canonical": "focused_papers/rca_agent_reliability/dong_hong/2026-12-16-wastewater-agent.md",
+      "groups": [
+        "dong_hong"
+      ],
+      "copies": [],
+      "synced_sha256": "0550c8be255c7878061949b41646b5510bf4a6e8dcef89f64d8a50d6631a96d5"
     }
   ],
   "storage_policy": "Focused notes live only in category directories; canonical is one category note and copies contains other categories only."

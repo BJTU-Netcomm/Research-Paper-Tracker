@@ -38,3 +38,7 @@
 | 2026-12-07 | LLMDP-U: Compiling LLM Reasoning into Persistent Time-Series Anomaly Detectors | 2026 | LLM / Time Series / Anomaly Detection | 预印本；workshop为作者/机构报告 | — | [卡片](../papers/2026/12/2026-12-07-llmdp-u.md) |
 
 | 2026-12-14 | TRACE: Training-Free Visual Anomaly Detection and Root-Cause Explanation for Multivariate Time Series | 2026 | Time Series / Anomaly Detection / RCA | 预印本；AAAI2027为作者声明 | — | [卡片](../focused_papers/rca_agent_reliability/dong_hong/2026-12-14-trace.md) |
+
+| 2026-12-16 | ASSAY: Testing Harness Edits Where the Agent Fails | 2026 | Agent / LLM; Failure Attribution; Selective Correction | arXiv 预印本 | — | [卡片](../focused_papers/rca_agent_reliability/liu_chuntai/2026-12-16-assay.md) |
+
+| 2026-12-16 | From mechanistic simulation to agentic operational intelligence for adaptive and sustainable wastewater treatment | 2026 | Agent / LLM; Root Cause Analysis; Water Treatment | arXiv 预印本 | — | [卡片](../focused_papers/rca_agent_reliability/dong_hong/2026-12-16-wastewater-agent.md) |

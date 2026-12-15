@@ -19,3 +19,7 @@
 | Stalled, Biased, and Confused: Uncovering Reasoning Failures in LLMs for Cloud-Based Root Cause Analysis | [阅读](2026-11-20-stalled-biased-confused.md) | [正本](../../../focused_papers/rca_agent_reliability/liu_chuntai/2026-11-20-stalled-biased-confused.md) |
 
 请优先根据检索范围文件第 6 节的顺序阅读。新增个人想法可另建 notes.md；现有生成副本被手改时同步会停止，不覆盖。
+
+## 2026-12-16 周三检索
+
+本轮新增0篇，当前11篇。固定近7天首次公开；Kerf与证据充分性诊断的联系不足，Agentic-DocVQA的停止质量未充分核实，WHOA首次日期在窗口外。详见[运行记录](../../../logs/2026-12-16-focused.md)。
