@@ -43,7 +43,7 @@
 
 - [PACT：既有故障类别在变化工况下的分类](../papers/2026/11/2026-11-20-pact.md)（2026-11-20）；不等同于因果根因定位。
 
-主题可重复归类，独立论文共 28 篇；收录日期见各卡片与总索引。
+主题可重复归类，独立论文共 29 篇；收录日期见各卡片与总索引。
 
 ## 开题报告相关专题
 
@@ -92,3 +92,7 @@
 - [ASSAY：局部修改的成对回放检验](../focused_papers/rca_agent_reliability/liu_chuntai/2026-12-16-assay.md)，刘春泰方向，Agent / Failure Attribution / Selective Correction。
 - [Wastewater Agent：工艺候选与证据约束诊断](../focused_papers/rca_agent_reliability/dong_hong/2026-12-16-wastewater-agent.md)，董泓方向，Agent / RCA / Water Treatment。
 - 当前专题21篇独立论文、28份分类卡片（刘15、戴11、董2）；上述历史16篇统计为初始批次，不是当前总量。
+
+## 2026-12-23 专题新增
+
+- [Verification Loops：修正与接受停止的条件](../focused_papers/rca_agent_reliability/liu_chuntai/2026-12-23-verification-loops.md)，刘/戴共用。专题22篇、30份分类卡片；刘16、戴12、董2。

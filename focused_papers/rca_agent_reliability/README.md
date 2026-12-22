@@ -38,3 +38,7 @@
 ## 当前数量（2026-12-16）
 
 新增[ASSAY](liu_chuntai/2026-12-16-assay.md)与[Wastewater Agent](dong_hong/2026-12-16-wastewater-agent.md)。专题21篇独立论文、28份分类卡片：刘15、戴11、董2。本轮配额使用刘1、戴0、董1；总库28篇。均为预印本、部分阅读，不在papers重复存放。
+
+## 当前数量（2026-12-23）
+
+新增[Verification Loops](liu_chuntai/2026-12-23-verification-loops.md)，刘、戴各一完整卡片；本轮刘1、戴1、董0，独立新增1。专题22篇独立论文、30份分类卡片；刘16、戴12、董2。总库29篇。

@@ -231,6 +231,19 @@
       ],
       "copies": [],
       "synced_sha256": "0550c8be255c7878061949b41646b5510bf4a6e8dcef89f64d8a50d6631a96d5"
+    },
+    {
+      "paper_id": "arxiv:2612.35337",
+      "title": "Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them",
+      "canonical": "focused_papers/rca_agent_reliability/liu_chuntai/2026-12-23-verification-loops.md",
+      "groups": [
+        "liu_chuntai",
+        "dai_yanan"
+      ],
+      "copies": [
+        "focused_papers/rca_agent_reliability/dai_yanan/2026-12-23-verification-loops.md"
+      ],
+      "synced_sha256": "6750756283002bae4d5cfb1c7efc7fb606a93c29fcdd724798d601fa7b30d466"
     }
   ],
   "storage_policy": "Focused notes live only in category directories; canonical is one category note and copies contains other categories only."
