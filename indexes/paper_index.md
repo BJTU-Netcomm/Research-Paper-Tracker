@@ -44,3 +44,5 @@
 | 2026-12-16 | From mechanistic simulation to agentic operational intelligence for adaptive and sustainable wastewater treatment | 2026 | Agent / LLM; Root Cause Analysis; Water Treatment | arXiv 预印本 | — | [卡片](../focused_papers/rca_agent_reliability/dong_hong/2026-12-16-wastewater-agent.md) |
 
 | 2026-12-23 | Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them | 2026 | Agent / Verification / Stopping | arXiv 预印本 | — | [卡片](../focused_papers/rca_agent_reliability/liu_chuntai/2026-12-23-verification-loops.md) |
+
+| 2026-12-25 | SAFE: Enhancing Time Series Anomaly Detection with Spectral-Anchor Guided Flow Matching | 2026 | Time Series / Anomaly Detection | arXiv 预印本；v2更新线索 | — | [卡片](../papers/2026/12/2026-12-25-safe.md) |
